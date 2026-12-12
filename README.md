@@ -24,8 +24,17 @@ in NASA's space-weather event records?
 5. Visualized the timeline, weekly counts and flare classes with Plotly.
 
 ## Results (Jan-Mar 2024)
+## Screenshots
+
+![Weekly events](screenshots/weekly.png)
+
+![Event details](screenshots/details.png)
+
+## Results (Jan-Mar 2024)
+
 - 177 flares, 296 CMEs, 3 geomagnetic storms in the selected period.
-- Add your own observations here after exploring the charts.
+- Event counts peaked in the weeks around Jan 28 and Mar 24, 2024.
+- Only 3 geomagnetic storms appear in this window, so conclusions about links between flares, CMEs and storms need a longer period.
 
 ## Limitations
 - DONKI event links are analyst annotations, not proof of causation.
@@ -44,3 +53,4 @@ streamlit run app.py
 ## Acknowledgements
 Data: NASA Community Coordinated Modeling Center (CCMC) DONKI.
 This project is independent and not affiliated with NASA.
+🔗 Live demo: https://solar-storm-observator-hckg4hjxupkb3bphxq6epj.streamlit.app/
