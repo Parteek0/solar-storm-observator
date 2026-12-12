@@ -1,5 +1,7 @@
 # ☀️ Solar Storm Observatory
 
+🔗 **Live demo:** https://solar-storm-observator-hckg4hjxupkb3bphxq6epj.streamlit.app/
+
 An interactive Streamlit dashboard that explores solar flares, coronal
 mass ejections (CMEs) and geomagnetic storms from NASA's DONKI database.
 
@@ -23,7 +25,6 @@ in NASA's space-weather event records?
 4. Removed duplicate events and records with invalid timestamps.
 5. Visualized the timeline, weekly counts and flare classes with Plotly.
 
-## Results (Jan-Mar 2024)
 ## Screenshots
 
 ![Weekly events](screenshots/weekly.png)
@@ -31,10 +32,10 @@ in NASA's space-weather event records?
 ![Event details](screenshots/details.png)
 
 ## Results (Jan-Mar 2024)
-
-- 177 flares, 296 CMEs, 3 geomagnetic storms in the selected period.
+- 177 flares, 296 CMEs and 3 geomagnetic storms in the selected period.
 - Event counts peaked in the weeks around Jan 28 and Mar 24, 2024.
-- Only 3 geomagnetic storms appear in this window, so conclusions about links between flares, CMEs and storms need a longer period.
+- Only 3 geomagnetic storms appear in this window, so conclusions about
+  links between flares, CMEs and storms need a longer period.
 
 ## Limitations
 - DONKI event links are analyst annotations, not proof of causation.
@@ -45,7 +46,7 @@ in NASA's space-weather event records?
 ## How to run
 ```bash
 python -m venv venv
-venv\Scripts\activate        # Windows
+venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -53,4 +54,3 @@ streamlit run app.py
 ## Acknowledgements
 Data: NASA Community Coordinated Modeling Center (CCMC) DONKI.
 This project is independent and not affiliated with NASA.
-🔗 Live demo: https://solar-storm-observator-hckg4hjxupkb3bphxq6epj.streamlit.app/
