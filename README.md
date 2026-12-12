@@ -44,3 +44,4 @@ streamlit run app.py
 ## Acknowledgements
 Data: NASA Community Coordinated Modeling Center (CCMC) DONKI.
 This project is independent and not affiliated with NASA.
+🔗 **Live demo:** https://solar-storm-observator-hckg4hjxupkb3bphxq6epj.streamlit.app/
